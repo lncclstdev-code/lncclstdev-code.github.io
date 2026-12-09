@@ -68,7 +68,7 @@
             I like the layer where software meets hardware: sensors, microcontrollers, wireless protocols and the firmware that ties them together. I graduated in Computer Engineering from the University of the Philippines Diliman in 2026, and my capstone and side projects are built around ESP32 and ESP8266 systems, from sensor fusion to smart home integration.
           </p>
           <p>
-            I also work as a Programmer at the City Government of Antipolo, developing and maintaining software that helps government employees streamline workflows and deliver better, more efficient services to citizens.
+            I also work as a Programmer at the City Government of Antipolo, developing and maintaining software that helps government employees streamline workflows and deliver better, more efficient services to citizens. I also did applied research as a student affiliate of the Smart Systems Laboratory at UP Diliman.
           </p>
         </div>
       </div>
@@ -103,7 +103,7 @@
           <div class="project-body">
             <h3>KLSG: Keyed Long-Lasting Smart Gateway</h3>
             <p>A capstone ESP32 smart doorbell that fuses camera pixel deviation, PIR and accelerometer readings into one feature vector and scores it with Mahalanobis distance against a calibrated baseline. Chi-square thresholds at 99.75%, 99.95% and 99.99% confidence grade each anomaly on an RGB LED and a live web dashboard.</p>
-            <p>A copper-pad and spring tamper contact, a fingerprint module and email alerts that name known or unknown visitors complete the system. Accounting for variance and correlation between sensors cut false positives compared with Euclidean distance, and a 3-hour calibration baseline proved the most stable day and night. Against a Ring Doorbell Pro it reached a 100% true positive rate on tampering with a near-zero false positive rate on normal foot traffic. The prototype was assessed at Technology Readiness Level 6 and presented at NEECECON 2026.</p>
+            <p>A copper-pad and spring tamper contact, a fingerprint module and email alerts that name known or unknown visitors complete the system, and the web dashboard adds a live camera feed, real-time sensor readouts and user management. Accounting for variance and correlation between sensors reduced false positives that Euclidean distance failed to capture in preliminary comparisons. Of the 1-, 2- and 3-hour calibration baselines compared by day and by night, the 3-hour one was the most stable. Against a Ring Doorbell Pro it reached a 100% true positive rate on tampering with a near-zero false positive rate on normal foot traffic. The prototype was assessed at Technology Readiness Level 6 and presented at NEECECON 2026.</p>
             <ul class="tags" aria-label="Technologies">
               <li>ESP32</li><li>Sensor fusion</li><li>Mahalanobis distance</li><li>PIR</li><li>Accelerometer</li><li>Camera</li><li>IoT</li>
             </ul>
@@ -127,10 +127,32 @@
           </div>
           <div class="project-body">
             <h3>ESP-NOW to ESPHome bridge for Home Assistant</h3>
-            <p>A protocol bridge that lets low-power ESP devices join a smart home without each one needing a full Wi-Fi connection. The hub receives JSON packets from the devices over ESP-NOW and passes them through UART to an ESPHome node, which exposes the data to Home Assistant dashboards and automations. It also sends commands back to individual devices by MAC address.</p>
+            <p>A protocol bridge that lets low-power ESP devices join a smart home without each one needing a full Wi-Fi connection. The hub receives JSON packets from the devices over ESP-NOW and passes them through UART to an ESPHome node, which exposes the data to Home Assistant dashboards and automations. It also sends commands back to individual devices by MAC address. The bridge translates between the two protocols, handling wireless reception on the ESP-NOW side and serial data exchange on the UART side, while the ESPHome side is configured to read the incoming UART data for dashboards and automations.</p>
             <p class="datapath">ESP-NOW devices → bridge → UART → ESPHome → Home Assistant</p>
             <ul class="tags" aria-label="Technologies">
               <li>ESP8266</li><li>ESP-NOW</li><li>UART</li><li>ESPHome</li><li>Home Assistant</li>
+            </ul>
+          </div>
+        </article>
+
+        <article class="project">
+          <div class="project-visual" aria-hidden="true">
+            <svg viewBox="0 0 240 150" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <rect x="20" y="20" width="200" height="110" rx="4"/>
+              <path d="M120 20v110M20 75h200"/>
+              <circle cx="120" cy="75" r="14"/>
+              <circle cx="60" cy="48" r="5" fill="currentColor"/>
+              <circle cx="180" cy="102" r="5" fill="currentColor"/>
+              <circle cx="60" cy="102" r="5"/>
+              <circle cx="180" cy="48" r="5"/>
+            </svg>
+          </div>
+          <div class="project-body">
+            <h3>SEVPC OpenPlay: booking and match queue web app</h3>
+            <p>A web app for a club's open-play sessions, currently live with 60 users. It handles session booking with automatic waiting lists, GCash and cash payment tracking with receipt uploads, and role-based administration.</p>
+            <p>A match queue manages courts, player check-ins, matchmaking and rankings during play. The frontend uses React and Vite, the backend runs on Cloudflare Workers (TypeScript, Hono) with D1 and R2, and a FastAPI and SQLite server covers local development.</p>
+            <ul class="tags" aria-label="Technologies">
+              <li>React</li><li>Vite</li><li>TypeScript</li><li>Cloudflare Workers</li><li>Hono</li><li>D1</li><li>R2</li><li>FastAPI</li>
             </ul>
           </div>
         </article>
@@ -142,28 +164,44 @@
         <h2 id="skills-title">Skills</h2>
         <dl class="skills">
           <div>
-            <dt>Embedded systems and prototyping</dt>
-            <dd>ESP32, ESP8266, Arduino, PlatformIO, FPGA, sensor integration, circuit design, prototyping, hardware debugging</dd>
-          </div>
-          <div>
             <dt>Programming</dt>
-            <dd>C/C++, Rust, Python, VB.NET, JavaScript, HDL and Verilog</dd>
+            <dd>Python, VB.NET, C, C++, C#, Rust, JavaScript, TypeScript, HDL and Verilog</dd>
           </div>
           <div>
-            <dt>Networking and protocols</dt>
-            <dd>ESP-NOW, UART, ESPHome, Home Assistant, TCP/IP, HTTP and HTTPS, DNS, routing fundamentals</dd>
+            <dt>Software development</dt>
+            <dd>Windows software development, REST APIs, Crystal Reports, Python scripting, system testing and review</dd>
           </div>
           <div>
-            <dt>Software and web</dt>
-            <dd>Django, FastAPI, REST APIs, MySQL, Crystal Reports, HTML, CSS, JavaScript</dd>
+            <dt>AI-assisted development</dt>
+            <dd>Claude-assisted programming (Claude Code), context engineering, prompt engineering, AI-assisted debugging and code review</dd>
           </div>
           <div>
-            <dt>Servers and cloud</dt>
-            <dd>Linux and Ubuntu, Apache, XAMPP, cPanel, SSH, Oracle Cloud Infrastructure</dd>
+            <dt>Web development</dt>
+            <dd>Django, FastAPI, Flask, React.js, HTML, CSS, JavaScript, TypeScript, Google Maps API, Meta (Facebook) Login SDK</dd>
+          </div>
+          <div>
+            <dt>Databases</dt>
+            <dd>MySQL, MySQL Server</dd>
+          </div>
+          <div>
+            <dt>Servers and deployment</dt>
+            <dd>Apache, XAMPP, cPanel, SSH, Ubuntu, Linux fundamentals, Koha, Synology NAS, server rack setup</dd>
+          </div>
+          <div>
+            <dt>Embedded systems and prototyping</dt>
+            <dd>ESP8266 and ESP32, STM32, Arduino, FPGA, IoT, sensor integration, sensor fusion, computer vision, circuit design, prototyping, hardware debugging</dd>
+          </div>
+          <div>
+            <dt>Networking and cloud</dt>
+            <dd>Computer networking, TCP/IP, HTTP and HTTPS, DNS, routing fundamentals, ESP-NOW, UART, ESPHome, Home Assistant, Oracle Cloud Infrastructure, Cloudflare Workers, D1 and R2 (personal project)</dd>
           </div>
           <div>
             <dt>Tools</dt>
-            <dd>Git, GitHub, VS Code, Arduino IDE, PlatformIO, AMD/Xilinx Vivado, MATLAB and Simulink, LTSpice, MySQL Workbench</dd>
+            <dd>Git, Git Bash, GitHub, VS Code, MySQL Workbench, Arduino IDE, PlatformIO, AMD/Xilinx Vivado Design Suite, MATLAB and Simulink, LTSpice, Microsoft Office</dd>
+          </div>
+          <div>
+            <dt>Other</dt>
+            <dd>Artificial intelligence, data privacy, privacy impact assessment, product development, research and development (R&amp;D)</dd>
           </div>
         </dl>
       </div>
@@ -176,14 +214,22 @@
           <section aria-labelledby="edu-title">
             <h3 id="edu-title">Education</h3>
             <p class="entry-title">BS Computer Engineering</p>
-            <p>University of the Philippines Diliman, Electrical and Electronics Engineering Institute. Graduated July 2026.</p>
-            <p class="coursework">Coursework: Embedded Systems (Microprocessors and Microcontrollers), Digital Systems Design, Electronics Engineering (Analog and Digital Circuits), Computer Networking, Data Structures and Algorithms, Object-Oriented Programming.</p>
+            <p>University of the Philippines Diliman, Electrical and Electronics Engineering Institute. Graduated July 2026. Grade: 2.0390.</p>
+            <p class="coursework">Coursework: Embedded Systems (Microprocessors and Microcontrollers), Digital Systems Design, Electronics Engineering (Analog and Digital Circuits), Computer Networking (TCP/IP, HTTP, DNS, routing, congestion control), Data Structures and Algorithms, Object-Oriented Programming.</p>
           </section>
 
           <section aria-labelledby="exp-title">
             <h3 id="exp-title">Experience</h3>
             <p class="entry-title">Programmer, City Government of Antipolo</p>
-            <p>Present. Builds and maintains software systems that streamline workflows for government employees and support better services to citizens, using VB.NET, Python (Django and FastAPI), MySQL, Crystal Reports and REST APIs on Apache, XAMPP, cPanel and Ubuntu servers.</p>
+            <p>Present. Builds and maintains software systems that streamline workflows for government employees and support better services to citizens.</p>
+            <ul class="bullets">
+              <li>Develops, tests and manages internal web applications and library systems, including fixes, system reviews, API work and Python scripting.</li>
+              <li>Sets up and maintains IT infrastructure: servers, network storage, network-connected devices, workstations and printers.</li>
+              <li>Provides administrative and technical support for city programs and events, including data reporting, document processing and presentation setup.</li>
+              <li>Works with VB.NET, Python (Django and FastAPI), MySQL, Crystal Reports and REST APIs, along with Apache, XAMPP, cPanel, SSH, Ubuntu, Koha, Synology NAS, the Google Maps API and the Meta (Facebook) Login SDK.</li>
+            </ul>
+            <p class="entry-title">Student Affiliate, Smart Systems Laboratory</p>
+            <p>August 2025 to June 2026, Electrical and Electronics Engineering Institute, UP Diliman. Applied research and development, prototyping and circuit design for IoT and embedded systems on ESP32 and ESP8266, using Python, Flask, C++, sensor fusion and computer vision.</p>
           </section>
 
           <section aria-labelledby="pres-title">
@@ -195,6 +241,10 @@
           <section aria-labelledby="cert-title">
             <h3 id="cert-title">Certifications</h3>
             <div class="entries">
+              <div>
+                <p class="entry-title">Privacy Impact Assessment 20-hr Training</p>
+                <p>Department of Information and Communications Technology, Philippines. November 2026.</p>
+              </div>
               <div>
                 <p class="entry-title">Civil Service Eligibility (Professional Level)</p>
                 <p>Civil Service Commission, Philippines. 2025, rating 93.29.</p>
