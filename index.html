@@ -102,8 +102,8 @@
           </div>
           <div class="project-body">
             <h3>KLSG: Keyed Long-Lasting Smart Gateway</h3>
-            <p>A capstone ESP32 smart doorbell that fuses camera pixel deviation, PIR and accelerometer readings into one feature vector and scores it with Mahalanobis distance against a calibrated baseline. Chi-square thresholds at 99.75%, 99.95% and 99.99% confidence grade each anomaly on an RGB LED and a live web dashboard.</p>
-            <p>A copper-pad and spring tamper contact, a fingerprint module and email alerts that name known or unknown visitors complete the system, and the web dashboard adds a live camera feed, real-time sensor readouts and user management. Accounting for variance and correlation between sensors reduced false positives that Euclidean distance failed to capture in preliminary comparisons. Of the 1-, 2- and 3-hour calibration baselines compared by day and by night, the 3-hour one was the most stable. Against a Ring Doorbell Pro it reached a 100% true positive rate on tampering with a near-zero false positive rate on normal foot traffic. The prototype was assessed at Technology Readiness Level 6 and presented at NEECECON 2026.</p>
+            <p>A capstone ESP32 smart doorbell that fuses camera pixel deviation, PIR and accelerometer readings into one feature vector and scores it with Mahalanobis distance against a calibrated baseline. Chi-square thresholds grade each anomaly on an RGB LED and a live web dashboard, which also streams the camera feed and manages users.</p>
+            <p>A tamper contact, a fingerprint module and email alerts for known and unknown visitors complete the system. Against a Ring Doorbell Pro it reached a 100% true positive rate on tampering with a near-zero false positive rate on normal foot traffic. It was assessed at Technology Readiness Level 6 and presented at NEECECON 2026.</p>
             <ul class="tags" aria-label="Technologies">
               <li>ESP32</li><li>Sensor fusion</li><li>Mahalanobis distance</li><li>PIR</li><li>Accelerometer</li><li>Camera</li><li>IoT</li>
             </ul>
@@ -136,16 +136,25 @@
         </article>
 
         <article class="project">
-          <div class="project-visual" aria-hidden="true">
-            <svg viewBox="0 0 240 150" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
-              <rect x="20" y="20" width="200" height="110" rx="4"/>
-              <path d="M120 20v110M20 75h200"/>
-              <circle cx="120" cy="75" r="14"/>
-              <circle cx="60" cy="48" r="5" fill="currentColor"/>
-              <circle cx="180" cy="102" r="5" fill="currentColor"/>
-              <circle cx="60" cy="102" r="5"/>
-              <circle cx="180" cy="48" r="5"/>
-            </svg>
+          <div class="project-media">
+            <figure class="is-main">
+              <a href="/assets/img/sevpc-matches.jpg" target="_blank" rel="noopener noreferrer">
+                <img src="/assets/img/sevpc-matches.jpg" alt="The SEVPC OpenPlay match queue showing two games running on courts 1 and 2, a free court 3, the player queue and live rankings" width="1280" height="800" loading="lazy">
+              </a>
+              <figcaption>Match queue and live rankings</figcaption>
+            </figure>
+            <figure>
+              <a href="/assets/img/sevpc-calendar.jpg" target="_blank" rel="noopener noreferrer">
+                <img src="/assets/img/sevpc-calendar.jpg" alt="The SEVPC OpenPlay calendar showing sessions with places left, a waitlist and an opening time" width="1280" height="800" loading="lazy">
+              </a>
+              <figcaption>Booking calendar</figcaption>
+            </figure>
+            <figure>
+              <a href="/assets/img/sevpc-payments.jpg" target="_blank" rel="noopener noreferrer">
+                <img src="/assets/img/sevpc-payments.jpg" alt="The SEVPC OpenPlay payment manager listing players by GCash and cash with paid marks and receipts to review" width="1280" height="800" loading="lazy">
+              </a>
+              <figcaption>Payment manager</figcaption>
+            </figure>
           </div>
           <div class="project-body">
             <h3>SEVPC OpenPlay: booking and match queue web app</h3>
@@ -154,6 +163,7 @@
             <ul class="tags" aria-label="Technologies">
               <li>React</li><li>Vite</li><li>TypeScript</li><li>Cloudflare Workers</li><li>Hono</li><li>D1</li><li>R2</li><li>FastAPI</li>
             </ul>
+            <a class="text-link" href="/sevpc-demo/" target="_blank" rel="noopener noreferrer">Try the live demo<span class="visually-hidden"> of SEVPC OpenPlay (sample data, runs in your browser)</span></a>
           </div>
         </article>
       </div>
@@ -242,12 +252,12 @@
             <h3 id="cert-title">Certifications</h3>
             <div class="entries">
               <div>
-                <p class="entry-title">Privacy Impact Assessment 20-hr Training</p>
-                <p>Department of Information and Communications Technology, Philippines. November 2026.</p>
+                <p class="entry-title">Civil Service Eligibility (Professional Level)</p>
+                <p>Civil Service Commission, Philippines. 2025, rating <strong class="rating">93.29</strong>.</p>
               </div>
               <div>
-                <p class="entry-title">Civil Service Eligibility (Professional Level)</p>
-                <p>Civil Service Commission, Philippines. 2025, rating 93.29.</p>
+                <p class="entry-title">Privacy Impact Assessment 20-hr Training</p>
+                <p>Department of Information and Communications Technology, Philippines. November 2026.</p>
               </div>
               <div>
                 <p class="entry-title">AI Fundamentals: Foundations for Understanding AI</p>

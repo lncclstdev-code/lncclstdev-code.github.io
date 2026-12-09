@@ -542,6 +542,14 @@ a { color: var(--accent-light); }
 .background > section { padding: clamp(1.25rem, 3vw, 2rem); }
 .background h3 { margin-bottom: 1rem; color: var(--accent-light); }
 .entries { display: grid; gap: 1.25rem; }
+/* Highlighted figure inside an entry (same pixel-underline look as the active nav link) */
+.rating {
+  padding: 0 0.4em;
+  font-weight: 700;
+  color: var(--main);
+  background: var(--accent-light);
+  box-shadow: 0 var(--px) 0 0 var(--accent);
+}
 .entry-title { font-weight: 700; font-size: var(--step-1); margin-bottom: 0.25rem; color: var(--text); }
 .background p:not(.entry-title) { color: var(--text-muted); margin-bottom: 0.5rem; }
 .coursework { font-size: var(--step--1); }
@@ -603,12 +611,12 @@ a { color: var(--accent-light); }
   .section::before { left: calc(50% - 36rem - 56px); }
   .section::after  { right: calc(50% - 36rem - 56px); animation-delay: -0.8s; }
 
-  #about::before    { background-image: url(/assets/img/px-ghost.svg); }
+  #about::before    { background-image: url(/assets/img/px-alien-crab.svg); }
   #about::after     { background-image: url(/assets/img/px-sparkle.svg); top: 14rem; }
   #projects::before { background-image: url(/assets/img/px-wifi.svg); }
   #projects::after  { background-image: url(/assets/img/px-chip.svg); top: 22rem; }
   #skills::before   { background-image: url(/assets/img/px-chip.svg); top: 9rem; }
-  #skills::after    { background-image: url(/assets/img/px-ghost.svg); }
+  #skills::after    { background-image: url(/assets/img/px-alien-squid.svg); }
   #background::before { background-image: url(/assets/img/px-sparkle.svg); }
   #background::after  { background-image: url(/assets/img/px-heart.svg); top: 18rem; }
   #contact::before  { background-image: url(/assets/img/px-wifi.svg); }
